@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 100%;
+  color: #172522;
+  background: #f4f8f6;
+  --muted: #425853;
+  --accent: #145b4a;
+  --line: #cad9d2;
+  --paper: #fff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.container {
+  width: min(100% - 2rem, 49rem);
+  margin-inline: auto;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover { text-decoration-thickness: 0.13em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.skip-link {
+  position: absolute;
+  inset: 0.5rem auto auto 0.5rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+  transform: translateY(calc(-100% - 0.5rem));
+}
+
+.skip-link:focus { transform: none; }
+
+.site-header { border-bottom: 1px solid var(--line); }
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  padding-block: 0.875rem;
+}
+
+.brand { font-weight: 650; }
+
+.policy, .home {
+  margin-block: clamp(1.25rem, 5vw, 3.5rem);
+  padding: clamp(1.125rem, 5vw, 3.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+
+h1, h2 { line-height: 1.22; }
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 6vw, 2.75rem);
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+p { margin: 0.65rem 0; }
+
+ul {
+  margin: 0.65rem 0;
+  padding-inline-start: 1.35rem;
+}
+
+li + li { margin-top: 0.35rem; }
+
+.date, .contact { color: var(--muted); }
+
+.policy-footer, .contact {
+  margin: 2rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.documents {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.documents section {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: #f4f8f6;
+}
+
+.documents h2 { margin-top: 0; }
